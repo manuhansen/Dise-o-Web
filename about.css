@@ -1,0 +1,86 @@
+
+@import url('https://fonts.googleapis.com/css2?family=New+Rocker&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&display=swap');
+
+.titulosobremi{
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+    padding: 20px;
+}
+.titulosobremi h1{
+    text-align: center;
+    background-color: brown;
+    color: white;
+    padding: 40px;
+    width: 600px;
+    border: 2px solid white;
+    border-radius: 5px;
+
+}
+
+.tablita {
+    margin: 20px auto;
+    width: 1000px;
+    height: 300px;
+
+}
+.tablita tr{
+    padding: 20px;
+    background-color: brown;
+}
+
+.tablita th{
+    text-align: center;
+    font-family: 'New Rocker', system-ui;
+    border: 2px solid white;
+    border-radius: 4px;
+}
+
+.tablita td{
+    text-align: center;
+    font-family: 'Dosis', system-ui;
+    border: 2px solid white;
+    border-radius: 4px;
+}
+
+.tituloprincipal{
+    display: flex;
+    margin: 10px;
+    padding: 20px 10px 5px 10px;
+    justify-content: center;
+}
+
+.tituloprincipal h1{
+    text-align: center;
+    background-color: rgb(42, 91, 165);
+    color: white;
+    padding: 20px;
+    width: 200px;
+    border: 2px solid white;
+    border-radius: 5px;
+
+}
+
+.cardabout {
+    background-color: #447bbe; 
+    width: 800px;
+    margin: 40px auto; 
+    padding: 20px;
+    padding-bottom: 60px;
+    border-radius: 2,5px; 
+    border: 4px solid #070916;
+}
+
+.cardabout p{
+    font-family: 'Dosis', system-ui;
+    font-size: 15px;
+    text-align: center;
+}
+
+.cardabout img{
+    text-align: center;
+    width: 200px;
+    padding-top: 20px;
+    padding-left: 300px;
+}
